@@ -492,3 +492,4 @@ jobs:
     with:
       os: ubuntu-24.04-arm
       artifact: ${{ github.sha }}-flatpak-tests-aarch64
+# workflow re-index trigger (no-op)
