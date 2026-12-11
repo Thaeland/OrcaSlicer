@@ -147,7 +147,7 @@ struct StrandLayerParams
     // immutable. The emission side still re-validates the opening run and refuses
     // the release (FS_RELEASE_UNSUPPORTED) when a loop has no qualifying run, so
     // a refused release never silently becomes R = 0.
-    const class TailReleaseParams* release_seam_params = nullptr;
+    const struct TailReleaseParams* release_seam_params = nullptr;
     // Longest segment the strand may be reported as, mm. Segments above it are
     // split at collinear points, so the geometry and its length are unchanged
     // and only the deposition resolution rises (the reference machine reports
